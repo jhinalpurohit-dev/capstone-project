@@ -1,1 +1,1 @@
-
+Intermediate project: Customer Segmentation
